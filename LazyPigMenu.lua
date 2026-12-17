@@ -319,7 +319,7 @@ function LazyPig_CreateOptionsFrame()
 	local fs_title = frame:CreateFontString(nil, "ARTWORK", "GameFontNormalSmall")
 	local LP_VERSION = GetAddOnMetadata("LazyPig", "Version")
 	fs_title:SetPoint("TOP", frame, "TOP", 0, -23)
-	fs_title:SetText("Obsideus' LazyPig Options v" .. LP_VERSION)
+	fs_title:SetText("LazyPig Options v" .. LP_VERSION)
 
 	frame.fs_title = fs_title
 
