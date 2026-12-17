@@ -1,10 +1,10 @@
 # LazyPig v6.0.11
 
-LazyPig is a World of Warcraft 1.12 addon for repeatable quest turn-ins, auto-dismount, loot handling, and other shortcuts.  Updated for Turtle/OctoWoW.  Credit to Ogrisch, mrmr, Lexie and TrumpetX for their past contributions.
+LazyPig is a World of Warcraft 1.12 addon for repeatable quest turn-ins, auto-dismount, loot handling, and other shortcuts.  Updated for Turtle/OctoWoW.  Credit to Ogrisch, mrmr, Lexie, TrumpetX and Obsideus for their past contributions.
 
 ## Install and configure
 
-Install LazyPig with the [Twilight Hammer Toolkit](https://github.com/obs1deus/twilighthammertoolkit) or another addon manager that supports GitHub repositories. For a manual installation, follow these steps.
+Install LazyPig with an addon manager that supports GitHub repositories. For a manual installation, follow these steps.
 
 1. Download and extract the repository ZIP.
 2. Rename the extracted folder to `LazyPig` and move it into your game's `Interface/AddOns` folder. The addon manifest should be at `Interface/AddOns/LazyPig/LazyPig.toc`.
