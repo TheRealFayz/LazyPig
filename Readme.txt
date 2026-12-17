@@ -56,7 +56,7 @@ Addons with similar functionality you don't need anymore
 - Automaton
 - Quick Loot
 - Block Salation
-- MailTo -> If you gonna use it anyways be sure to disable _LazyPig features(Improved Right Click and Shift Split/Merge) to avoid override.
+- MailTo -> If you gonna use it anyways be sure to disable LazyPig features(Improved Right Click and Shift Split/Merge) to avoid override.
 
 New in v1.7 
 Added new feature record/replay for repeatable quests that allows you to complete them extremely fast.

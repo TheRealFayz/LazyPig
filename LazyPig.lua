@@ -44,13 +44,13 @@ LPCONFIG.GOSSIP = true
 LPCONFIG.SALVA = false
 LPCONFIG.REMOVEMANABUFFS = false
 
-BINDING_HEADER_LP_HEADER = "_LazyPig";
+BINDING_HEADER_LP_HEADER = "LazyPig";
 BINDING_NAME_LOGOUT = "Logout";
 BINDING_NAME_UNSTUCK = "Unstuck";
 BINDING_NAME_RELOAD = "Reaload UI";
 BINDING_NAME_DUEL = "Target WSG EFC/Duel Request-Cancel";
 BINDING_NAME_WSGDROP = "Drop WSG Flag/Remove Slow Fall";
-BINDING_NAME_MENU = "_LazyPig Menu";
+BINDING_NAME_MENU = "LazyPig Menu";
 
 local Original_SelectGossipActiveQuest = SelectGossipActiveQuest;
 local Original_SelectGossipAvailableQuest = SelectGossipAvailableQuest;
@@ -428,11 +428,11 @@ function ScheduleFunctionLaunch(func, delay)
 end
 
 function LazyPig_OnEvent(event)
-	if (event == "ADDON_LOADED") and (arg1 == "_LazyPig") then
+	if (event == "ADDON_LOADED") and (arg1 == "LazyPig") then
 		this:UnregisterEvent("ADDON_LOADED")
-		local LP_TITLE = GetAddOnMetadata("_LazyPig", "Title")
-		local LP_VERSION = GetAddOnMetadata("_LazyPig", "Version")
-		local LP_AUTHOR = GetAddOnMetadata("_LazyPig", "Author")
+		local LP_TITLE = GetAddOnMetadata("LazyPig", "Title")
+		local LP_VERSION = GetAddOnMetadata("LazyPig", "Version")
+		local LP_AUTHOR = GetAddOnMetadata("LazyPig", "Author")
 
 		DEFAULT_CHAT_FRAME:AddMessage(LP_TITLE .. " v" .. LP_VERSION .. " by " .."|cffFF0066".. LP_AUTHOR .."|cffffffff".. " loaded, type".."|cff00eeee".." /lp".."|cffffffff for options")
 	elseif (event == "PLAYER_LOGIN") then
@@ -747,7 +747,7 @@ function MailtoCheck(msg)
 		MailTo_Option.noauction = disable
 		MailTo_Option.notrade = disable
 		MailTo_Option.noclick = disable
-		if msg then DEFAULT_CHAT_FRAME:AddMessage("_LazyPig: Warning Improved Right Click and Easy Split/Merge features may override MailTo addon functionality !") end
+		if msg then DEFAULT_CHAT_FRAME:AddMessage("LazyPig: Warning Improved Right Click and Easy Split/Merge features may override MailTo addon functionality !") end
 	end
 end
 

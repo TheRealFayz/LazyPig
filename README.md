@@ -7,12 +7,12 @@ Obsideus' LazyPig is a World of Warcraft 1.12 addon for repeatable quest turn-in
 Install LazyPig with the [Twilight Hammer Toolkit](https://github.com/obs1deus/twilighthammertoolkit) or another addon manager that supports GitHub repositories. For a manual installation, follow these steps.
 
 1. Download and extract the repository ZIP.
-2. Rename the extracted folder to `_LazyPig` and move it into your game's `Interface/AddOns` folder. The addon manifest should be at `Interface/AddOns/_LazyPig/_LazyPig.toc`.
+2. Rename the extracted folder to `LazyPig` and move it into your game's `Interface/AddOns` folder. The addon manifest should be at `Interface/AddOns/LazyPig/LazyPig.toc`.
 3. Start the game or run `/reload`. Type `/lp` or `/lazypig` to open the options window. Click **Show Keybinds** to open the docked shortcuts panel. Use **Undock** to move it independently and **Dock** to reattach it.
 
 ### Upgrading from another LazyPig fork
 
-Install into the existing `Interface/AddOns/_LazyPig` folder and replace matching files when prompted. Addon managers need to target that same folder. If an older fork uses a different folder name, remove that copy separately so the client loads a single LazyPig installation.
+Install into the existing `Interface/AddOns/LazyPig` folder and replace matching files when prompted. Addon managers need to target that same folder. If an older fork uses a different folder name, remove that copy separately so the client loads a single LazyPig installation.
 
 ## Resize the options window
 
@@ -86,7 +86,7 @@ Necrotic Runes are automatically rolled **Need**.
 | **Alt** with the merchant window open | Sell poor-quality items and repair. |
 | **Shift + right-click** in your bags | Start a stack split when **Easy Split/Merge** is enabled. Use **Alt** to increase the split count and **Ctrl** to decrease it. |
 
-Enable **Special Key Combinations** for the multi-modifier shortcuts. Settings for **Logout**, **Unstuck**, **Reload UI**, **Duel / EFC**, **Drop WSG Flag / Remove Slow Fall**, and **Menu** are in the game's Key Bindings menu under **_LazyPig**.
+Enable **Special Key Combinations** for the multi-modifier shortcuts. Settings for **Logout**, **Unstuck**, **Reload UI**, **Duel / EFC**, **Drop WSG Flag / Remove Slow Fall**, and **Menu** are in the game's Key Bindings menu under **LazyPig**.
 
 ## Compatibility and credits
 

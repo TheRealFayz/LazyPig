@@ -2,7 +2,7 @@
 ..\FrameXML\UI.xsd">
 	
 	
-	<!-- _LazyPig -->
+	<!-- LazyPig -->
 	
 	<CheckButton name="LazyPigCheckboxTemplate" hidden="false" virtual="true">
 		<Size>
@@ -68,7 +68,7 @@
 					</Anchors>
 				</Texture>
 				
-				<FontString name="LazyPigFrameTitleText" inherits="GameFontNormal" text="_LazyPig Menu">
+				<FontString name="LazyPigFrameTitleText" inherits="GameFontNormal" text="LazyPig Menu">
 					<Anchors>
 						<Anchor point="TOP" relativeTo="LazyPigOptions">
 							<Offset>
